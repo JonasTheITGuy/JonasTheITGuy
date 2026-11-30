@@ -26,14 +26,15 @@ I'm a senior consultant specializing in **infrastructure and cloud**, with a str
 
 ## 🛠️ Tech & tools
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure](https://img.shields.io/badge/BICEP-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Bicep](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftbicep&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-> Add or remove badges at [shields.io](https://shields.io) or [simpleicons.org](https://simpleicons.org) to match your stack (Bicep, Terraform, Entra ID, Intune, Azure DevOps...).
-
+<!--- Add or remove badges at [shields.io](https://shields.io) or [simpleicons.org](https://simpleicons.org) to match your stack (Bicep, Terraform, Entra ID, Intune, Azure DevOps...).
+-->
 ## 📜 Certifications
 
 <!-- Replace with your actual certifications -->
