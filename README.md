@@ -50,6 +50,7 @@ I'm a senior consultant specializing in **infrastructure and cloud**, with a str
 
 Scripts, tools and experiments from my day-to-day work in cloud and infrastructure: mostly PowerShell automation, Azure reporting and tooling that saves time.
 
+<!---
 ## 📊 GitHub stats
 
 <div align="center">
@@ -58,6 +59,7 @@ Scripts, tools and experiments from my day-to-day work in cloud and infrastructu
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jonastheitguy&layout=compact&hide_border=true)
 
 </div>
+-->
 
 ## 📫 Let's connect
 
