@@ -42,7 +42,7 @@ I'm a senior consultant specializing in **infrastructure and cloud**, with a str
 - 🏅 Microsoft Certified: *MS-900 Microsoft 365 Fundamentals*
 - 🏅 Microsoft Certified: *SC-900 Microsoft Certified: Security, Compliance, and Identity Fundamentals*
 - 🏅 Microsoft Certified: *AB-900 Microsoft 365 Copilot and Agent Administration Fundamentals*
-- 🏅 Microsoft Certified: *AB-900 GitHub Fundamentals*
+- 🏅 Microsoft Certified: *GH-900 GitHub Fundamentals*
 - 🏅 Microsoft Certified: *AZ-104 Azure Administrator Associate*
 - 🏅 Microsoft Certified: *AB-730 AI Business Professional*
 
